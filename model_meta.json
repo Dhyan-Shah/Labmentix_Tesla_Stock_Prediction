@@ -1,0 +1,6 @@
+{
+  "look_back": 60,
+  "target_col": "Adj Close",
+  "data_min": 15.8,
+  "data_max": 780.0
+}

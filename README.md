@@ -43,8 +43,7 @@ Tesla_Stock_Prediction/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/tesla-stock-prediction.git
-cd tesla-stock-prediction
+git https://github.com/Dhyan-Shah/Labmentix_Tesla_Stock_Prediction.git
 ```
 
 ### 2. Install dependencies
@@ -242,7 +241,7 @@ GridSearch over 8 combinations using **TimeSeriesSplit (3-fold)** — standard C
 
 **Dhyan**
 Labmentix Data Science & AI-ML Internship · Task 3
-[GitHub](https://github.com/your-username/tesla-stock-prediction)
+[GitHub]https://github.com/Dhyan-Shah/Labmentix_Tesla_Stock_Prediction
 
 ---
 
